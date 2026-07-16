@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Aastha Shukla's portfolio - projects, skills, and contact details."
+    />
+    <title>Aastha Shukla | Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="water-scene" aria-hidden="true">
+      <span class="water-glow glow-one"></span>
+      <span class="water-glow glow-two"></span>
+      <span class="bubble bubble-one"></span>
+      <span class="bubble bubble-two"></span>
+      <span class="bubble bubble-three"></span>
+      <span class="bubble bubble-four"></span>
+      <span class="bubble bubble-five"></span>
+    </div>
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Aastha Shukla home">
+        <span>AS</span>
+        Aastha Shukla
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="sr-only">Open menu</span>
+        <span></span><span></span>
+      </button>
+
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <button class="theme-toggle" type="button" aria-label="Switch to light theme" title="Switch theme">
+        <span aria-hidden="true">☀</span>
+      </button>
+    </header>
+
+    <main>
+      <section id="home" class="hero section glass-panel">
+        <div>
+          <p class="eyebrow"><h1>Hello, I’m Aastha Shukla</h1></p>
+          <!-- <h1>Building useful, <em>thoughtful</em> digital experiences.</h1> -->
+          <p class="role-line">
+            A <span id="role-rotator" class="role-rotator" aria-live="polite">Software Developer</span>
+          </p>
+          <p class="lead">
+            Full-stack developer and machine-learning enthusiast focused on simple interfaces and practical solutions.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#projects">View projects</a>
+            <a class="button secondary" href="#contact">Get in touch</a>
+          </div>
+        </div>
+        <aside class="hero-card" aria-label="Developer profile">
+          <div class="avatar">AS</div>
+          <p class="availability"><span></span> Available for opportunities</p>
+          <h2>Aastha Shukla</h2>
+          <p>Full-stack developer<br />Machine-learning enthusiast</p>
+        </aside>
+      </section>
+
+      <div class="wave-divider" aria-hidden="true"><span></span><span></span><span></span></div>
+
+      <section id="about" class="section about glass-panel">
+        <div>
+          <p class="eyebrow">About</p>
+          <h2>Good software starts with a clear problem.</h2>
+        </div>
+        <p>
+          I enjoy taking ideas from first sketch to polished, responsive products. My work blends product thinking, web development, and data-driven problem solving.
+        </p>
+      </section>
+
+      <section id="skills" class="section glass-panel">
+        <p class="eyebrow">Skills</p>
+        <h2>Tools I use to make ideas real.</h2>
+        <div class="skill-grid">
+          <article><span>01</span><h3>Frontend</h3><p>HTML, CSS, JavaScript, React, Next.js, Tailwind CSS</p></article>
+          <article><span>02</span><h3>Backend</h3><p>Node.js, Express, Flask, REST APIs, MongoDB</p></article>
+          <article><span>03</span><h3>Data & ML</h3><p>Python, Pandas, NumPy, Scikit-learn, PostgreSQL</p></article>
+          <article><span>04</span><h3>Workflow</h3><p>Git, GitHub, Figma, Postman, Docker</p></article>
+        </div>
+      </section>
+
+      <section id="projects" class="section projects-section glass-panel">
+        <p class="eyebrow">Projects</p>
+        <div class="section-heading">
+          <h2>Selected work.</h2>
+          <div class="filters" aria-label="Filter projects">
+            <button class="filter active" type="button" data-filter="all">All</button>
+            <button class="filter" type="button" data-filter="frontend">Frontend</button>
+            <button class="filter" type="button" data-filter="full-stack">Full stack</button>
+            <button class="filter" type="button" data-filter="machine-learning">Machine learning</button>
+          </div>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card" data-category="frontend">
+            <div class="project-number">01</div>
+            <p class="tag">Frontend · 2026</p>
+            <h3>Personal Portfolio</h3>
+            <p>A responsive portfolio that makes projects, skills, and contact details easy to explore.</p>
+            <button class="text-button project-details" type="button" data-project="portfolio">View details <span>→</span></button>
+          </article>
+          <article class="project-card" data-category="machine-learning">
+            <div class="project-number">02</div>
+            <p class="tag">Machine learning · 2025</p>
+            <h3>Urban Intelligence</h3>
+            <p>A focused workspace for explainable property-price estimates and locality insights.</p>
+            <button class="text-button project-details" type="button" data-project="urban">View details <span>→</span></button>
+          </article>
+          <article class="project-card" data-category="full-stack">
+            <div class="project-number">03</div>
+            <p class="tag">Full stack · 2025</p>
+            <h3>Disaster Preparedness</h3>
+            <p>An action-oriented platform for incident reporting, checklists, and resource coordination.</p>
+            <button class="text-button project-details" type="button" data-project="disaster">View details <span>→</span></button>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="section contact-section glass-panel">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2>Let’s build something useful.</h2>
+          <p>Have an opportunity or an idea? I’d love to hear about it.</p>
+          <a class="email-link" href="mailto:hello@aasthashukla.dev">hello@aasthashukla.dev ↗</a>
+          <div class="social-links" aria-label="Social media links">
+            <a class="social-icon" href="https://www.linkedin.com/" target="_blank" rel="noreferrer" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 8.5v9M6.5 5.5v.1M10.5 17.5v-5.2c0-2.8 4.8-3 4.8 0v5.2M15.3 12.8v-1.1c0-3.3 5.2-3.6 5.2.3v5.6" /></svg>
+            </a>
+            <a class="social-icon" href="https://github.com/" target="_blank" rel="noreferrer" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4.5 1.4-4.5-2.5-6.3-3m12.6 5v-3.5c0-1 .1-1.5-.5-2.2 2.3-.3 4.7-1.1 4.7-5a3.9 3.9 0 0 0-1-2.7 3.6 3.6 0 0 0-.1-2.7s-.9-.3-3 1.1a10.5 10.5 0 0 0-5.4 0C7.9 4.3 7 4.6 7 4.6a3.6 3.6 0 0 0-.1 2.7 3.9 3.9 0 0 0-1 2.7c0 3.9 2.4 4.7 4.7 5-.6.7-.6 1.4-.5 2.2V21" /></svg>
+            </a>
+            <a class="social-icon" href="https://www.instagram.com/" target="_blank" rel="noreferrer" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="4" /><circle cx="12" cy="12" r="4" /><circle cx="17.6" cy="6.5" r=".8" /></svg>
+            </a>
+          </div>
+        </div>
+        <form id="contact-form" novalidate>
+          <label>
+            Name
+            <input name="name" autocomplete="name" required placeholder="Your name" />
+          </label>
+          <label>
+            Email
+            <input name="email" type="email" autocomplete="email" required placeholder="you@example.com" />
+          </label>
+          <label>
+            Message
+            <textarea name="message" required rows="5" placeholder="Tell me about your project or opportunity."></textarea>
+          </label>
+          <button class="button primary" type="submit">Send message</button>
+          <p id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>© <span id="year"></span> Aastha Shukla</p>
+      <a href="#home">Back to top ↑</a>
+    </footer>
+
+    <dialog id="project-modal" aria-labelledby="modal-title">
+      <button id="close-modal" class="close-modal" type="button" aria-label="Close project details">×</button>
+      <p id="modal-category" class="eyebrow"></p>
+      <h2 id="modal-title"></h2>
+      <p id="modal-description"></p>
+      <ul id="modal-stack"></ul>
+    </dialog>
+
+    <script src="script.js"></script>
+  </body>
+</html>
