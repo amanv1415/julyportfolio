@@ -33,6 +33,7 @@
 
       <nav id="site-nav" class="site-nav" aria-label="Main navigation">
         <a href="#about">About</a>
+        <a href="#resume">Resume</a>
         <a href="#skills">Skills</a>
         <a href="#projects">Projects</a>
         <a href="#contact">Contact</a>
@@ -45,9 +46,9 @@
 
     <main>
       <section id="home" class="hero section glass-panel">
-        <div>
-          <p class="eyebrow"><h1>Hello, I’m Aastha Shukla</h1></p>
-          <!-- <h1>Building useful, <em>thoughtful</em> digital experiences.</h1> -->
+        <div class="hero-copy">
+          <p class="eyebrow">Home</p>
+          <h1>Hello, I’m Aastha Shukla</h1>
           <p class="role-line">
             A <span id="role-rotator" class="role-rotator" aria-live="polite">Software Developer</span>
           </p>
@@ -55,16 +56,41 @@
             Full-stack developer and machine-learning enthusiast focused on simple interfaces and practical solutions.
           </p>
           <div class="hero-actions">
+            <a class="button secondary" href="#resume">Download resume</a>
             <a class="button primary" href="#projects">View projects</a>
             <a class="button secondary" href="#contact">Get in touch</a>
           </div>
         </div>
-        <aside class="hero-card" aria-label="Developer profile">
-          <div class="avatar">AS</div>
-          <p class="availability"><span></span> Available for opportunities</p>
-          <h2>Aastha Shukla</h2>
-          <p>Full-stack developer<br />Machine-learning enthusiast</p>
-        </aside>
+        <figure class="hero-card hero-media" aria-label="Developer profile">
+          <img class="hero-photo" src="assets/aastha.jpeg" alt="Portrait of Aastha Shukla" />
+          <figcaption>
+            <p class="availability"><span></span> Available for opportunities</p>
+            <h2>Aastha Shukla</h2>
+            <p>Full-stack developer<br />Machine-learning enthusiast</p>
+          </figcaption>
+        </figure>
+      </section>
+
+      <section id="education" class="section education-section glass-panel">
+        <div>
+          <p class="eyebrow">Education</p>
+          <h2>My academic background.</h2>
+          <p>
+            I have built my foundation through coursework and practical learning in computer science, software development, and applied machine learning.
+          </p>
+        </div>
+        <div class="education-timeline" aria-label="Education timeline">
+          <article class="education-card">
+            <span class="education-year">2022 - 2026</span>
+            <h3>Bachelor’s Degree</h3>
+            <p>Computer Science and Engineering</p>
+          </article>
+          <article class="education-card">
+            <span class="education-year">2024 - 2025</span>
+            <h3>Specialized Learning</h3>
+            <p>Web development, data structures, and machine learning projects</p>
+          </article>
+        </div>
       </section>
 
       <div class="wave-divider" aria-hidden="true"><span></span><span></span><span></span></div>
@@ -77,6 +103,27 @@
         <p>
           I enjoy taking ideas from first sketch to polished, responsive products. My work blends product thinking, web development, and data-driven problem solving.
         </p>
+      </section>
+
+      <section id="resume" class="section resume-section glass-panel">
+        <div>
+          <p class="eyebrow">Resume</p>
+          <h2>Download my resume.</h2>
+          <p>
+            A quick view of my background, skills, and project experience in a downloadable PDF.
+          </p>
+          <a class="button primary" href="resume.pdf" download="Aastha-Shukla-Resume.pdf">Download resume</a>
+        </div>
+        <article class="resume-card" aria-label="Resume summary">
+          <p class="tag">Snapshot</p>
+          <h3>Full-stack development, UI systems, and machine learning.</h3>
+          <ul>
+            <li>Frontend interfaces</li>
+            <li>REST APIs and backend services</li>
+            <li>Data analysis and machine learning</li>
+            <li>GitHub, Figma, and deployment workflows</li>
+          </ul>
+        </article>
       </section>
 
       <section id="skills" class="section glass-panel">
@@ -104,24 +151,45 @@
 
         <div class="project-grid">
           <article class="project-card" data-category="frontend">
+            <a class="project-shot" href="https://example.com/portfolio" target="_blank" rel="noreferrer" aria-label="Open Personal Portfolio project">
+              <img src="assets/project-portfolio.svg" alt="Screenshot preview of the Personal Portfolio project" />
+            </a>
             <div class="project-number">01</div>
             <p class="tag">Frontend · 2026</p>
             <h3>Personal Portfolio</h3>
             <p>A responsive portfolio that makes projects, skills, and contact details easy to explore.</p>
+            <div class="project-links">
+              <a class="project-link" href="https://example.com/portfolio" target="_blank" rel="noreferrer">Live project</a>
+              <a class="project-link" href="https://github.com/" target="_blank" rel="noreferrer">GitHub</a>
+            </div>
             <button class="text-button project-details" type="button" data-project="portfolio">View details <span>→</span></button>
           </article>
           <article class="project-card" data-category="machine-learning">
+            <a class="project-shot" href="https://example.com/urban-intelligence" target="_blank" rel="noreferrer" aria-label="Open Urban Intelligence project">
+              <img src="assets/project-urban.svg" alt="Screenshot preview of the Urban Intelligence project" />
+            </a>
             <div class="project-number">02</div>
             <p class="tag">Machine learning · 2025</p>
             <h3>Urban Intelligence</h3>
             <p>A focused workspace for explainable property-price estimates and locality insights.</p>
+            <div class="project-links">
+              <a class="project-link" href="https://example.com/urban-intelligence" target="_blank" rel="noreferrer">Live project</a>
+              <a class="project-link" href="https://github.com/" target="_blank" rel="noreferrer">GitHub</a>
+            </div>
             <button class="text-button project-details" type="button" data-project="urban">View details <span>→</span></button>
           </article>
           <article class="project-card" data-category="full-stack">
+            <a class="project-shot" href="https://example.com/disaster-preparedness" target="_blank" rel="noreferrer" aria-label="Open Disaster Preparedness project">
+              <img src="assets/project-disaster.svg" alt="Screenshot preview of the Disaster Preparedness project" />
+            </a>
             <div class="project-number">03</div>
             <p class="tag">Full stack · 2025</p>
             <h3>Disaster Preparedness</h3>
             <p>An action-oriented platform for incident reporting, checklists, and resource coordination.</p>
+            <div class="project-links">
+              <a class="project-link" href="https://example.com/disaster-preparedness" target="_blank" rel="noreferrer">Live project</a>
+              <a class="project-link" href="https://github.com/" target="_blank" rel="noreferrer">GitHub</a>
+            </div>
             <button class="text-button project-details" type="button" data-project="disaster">View details <span>→</span></button>
           </article>
         </div>
@@ -140,8 +208,14 @@
             <a class="social-icon" href="https://github.com/" target="_blank" rel="noreferrer" aria-label="GitHub">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4.5 1.4-4.5-2.5-6.3-3m12.6 5v-3.5c0-1 .1-1.5-.5-2.2 2.3-.3 4.7-1.1 4.7-5a3.9 3.9 0 0 0-1-2.7 3.6 3.6 0 0 0-.1-2.7s-.9-.3-3 1.1a10.5 10.5 0 0 0-5.4 0C7.9 4.3 7 4.6 7 4.6a3.6 3.6 0 0 0-.1 2.7 3.9 3.9 0 0 0-1 2.7c0 3.9 2.4 4.7 4.7 5-.6.7-.6 1.4-.5 2.2V21" /></svg>
             </a>
-            <a class="social-icon" href="https://www.instagram.com/" target="_blank" rel="noreferrer" aria-label="Instagram">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="4" /><circle cx="12" cy="12" r="4" /><circle cx="17.6" cy="6.5" r=".8" /></svg>
+            <a class="social-icon" href="https://x.com/" target="_blank" rel="noreferrer" aria-label="X">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 4.5l6.8 8.8-6.8 6.2h2.6l6-5.4 4.2 5.4h5L14.3 9.8l5.7-5.3h-2.6l-5.3 4.8-3.8-4.8z" /></svg>
+            </a>
+            <a class="social-icon" href="https://wa.me/" target="_blank" rel="noreferrer" aria-label="WhatsApp">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5a8.5 8.5 0 0 0-7.4 12.7L3.5 20.5l4.4-1a8.5 8.5 0 1 0 4.1-16z" /><path d="M9.5 8.3c.2-.4.4-.4.7-.4h.6c.2 0 .4 0 .5.3l.8 1.9c.1.3.1.5 0 .7l-.5.6c-.1.2-.2.4-.1.7.3.6.9 1.5 1.7 2.2.8.7 1.8 1.2 2.5 1.4.3.1.5 0 .7-.1l.7-.5c.2-.2.4-.2.7-.1l1.8.8c.3.1.4.3.4.5 0 .5-.2 1.1-.6 1.5-.4.5-1 .7-1.6.7-1.8 0-4.5-1.2-6.8-3.5-2.3-2.3-3.5-5-3.5-6.8 0-.6.2-1.2.7-1.6.4-.4 1-.6 1.5-.6" /></svg>
+            </a>
+            <a class="social-icon" href="mailto:hello@aasthashukla.dev" aria-label="Email">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="14" rx="3" /><path d="M5 7.2 12 12l7-4.8M5.5 17h13" /></svg>
             </a>
           </div>
         </div>
@@ -175,6 +249,10 @@
       <h2 id="modal-title"></h2>
       <p id="modal-description"></p>
       <ul id="modal-stack"></ul>
+      <div class="modal-links">
+        <a id="modal-live-link" class="button primary" href="#" target="_blank" rel="noreferrer">Open project</a>
+        <a id="modal-github-link" class="button secondary" href="#" target="_blank" rel="noreferrer">View GitHub</a>
+      </div>
     </dialog>
 
     <script src="script.js"></script>

@@ -5,6 +5,8 @@ const form = document.querySelector("#contact-form");
 const status = document.querySelector("#form-status");
 const modal = document.querySelector("#project-modal");
 const roleRotator = document.querySelector("#role-rotator");
+const modalLiveLink = document.querySelector("#modal-live-link");
+const modalGithubLink = document.querySelector("#modal-github-link");
 
 const projects = {
   portfolio: {
@@ -12,18 +14,24 @@ const projects = {
     title: "Personal Portfolio",
     description: "A simple, responsive portfolio built with plain HTML, CSS, and JavaScript. It includes theme persistence, project filters, accessible project details, and a browser-only contact flow.",
     stack: ["HTML", "CSS", "JavaScript"],
+    liveUrl: "https://example.com/portfolio",
+    githubUrl: "https://github.com/",
   },
   urban: {
     category: "Machine learning · 2025",
     title: "Urban Intelligence",
     description: "A decision-support workspace that combines property data, locality insights, and explainable price estimates in one focused experience.",
     stack: ["Python", "Flask", "Scikit-learn", "PostgreSQL"],
+    liveUrl: "https://example.com/urban-intelligence",
+    githubUrl: "https://github.com/",
   },
   disaster: {
     category: "Full stack · 2025",
     title: "Disaster Preparedness",
     description: "A coordination platform for incident reporting, practical preparedness checklists, and clear resource updates during urgent situations.",
     stack: ["MongoDB", "Express", "React", "Node.js"],
+    liveUrl: "https://example.com/disaster-preparedness",
+    githubUrl: "https://github.com/",
   },
 };
 
@@ -83,6 +91,8 @@ document.querySelectorAll(".project-details").forEach((button) => {
     document.querySelector("#modal-title").textContent = project.title;
     document.querySelector("#modal-description").textContent = project.description;
     document.querySelector("#modal-stack").innerHTML = project.stack.map((item) => `<li>${item}</li>`).join("");
+    modalLiveLink.href = project.liveUrl;
+    modalGithubLink.href = project.githubUrl;
     modal.showModal();
   });
 });
